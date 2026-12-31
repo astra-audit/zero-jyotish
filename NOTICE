@@ -1,0 +1,43 @@
+NOTICE — zero-jyotish
+=====================
+
+1. Source Code License
+----------------------
+Copyright (C) 2026 zero-jyotish contributors
+
+All original source code, scripts, tests, and documentation in this repository
+are licensed under the GNU Affero General Public License v3.0 or later
+(GNU AGPL-3.0-or-later), compatible with `pyswisseph`. See `LICENSE` for the
+verbatim official text of GNU AGPL-3.0.
+
+2. Third-Party Astronomical Library & Ephemeris Attribution
+-----------------------------------------------------------
+Astronomical calculations use `pyswisseph` (Python binding for Swiss Ephemeris,
+https://www.astro.com/swisseph/). Swiss Ephemeris `.se1` data files are NOT
+bundled in this repository. Only `sepl_18.se1` and `semo_18.se1` (`1800–2399 CE`)
+are required for the `1800+` audit; local `.se1` files carry the following
+verbatim header notice:
+
+  Copyright Astrodienst AG, Switzerland, 2014. Ephemeris based on JPL Ephemeris DE431.
+
+3. Non-Redistribution of Astro-Databank XML & Ephemeris Files
+-------------------------------------------------------------
+Neither the Astrodienst Astro-Databank export (`c_sample.xml`) nor Swiss
+Ephemeris `.se1` data files are bundled, redistributed, or offered for private
+transfer by this repository. The `c_sample.xml` export carries an upstream
+`<important_notice>` restricting publication, redistribution, and service use
+of `research_data` (categories, relationships, events) without individual
+permission from the copyright holder. Users must obtain their own copy directly
+from Astrodienst (`https://www.astro.com/adbexport/`).
+
+4. Synthetic Test Fixtures
+--------------------------
+`tests/fixtures_10_charts.yaml` contains 10 purely synthetic (fictional) birth
+records and 30 synthetic dated events generated solely for deterministic
+`SWIEPH` calculation regression testing. It contains zero Astro-Databank
+entries, real names, biographies, or images.
+
+5. Non-Affiliation Notice
+-------------------------
+This project is independent and is not affiliated with, sponsored by, or
+endorsed by Astrodienst AG or Astro-Databank.
